@@ -1,1 +1,1 @@
-#### 'app/helpers'
+#### 1. Location: 'app/helpers'
