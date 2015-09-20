@@ -1,4 +1,5 @@
 #### Manifest files  
+`
 /*
  * This is a manifest file that'll be compiled into application.css, which will include all the files
  * listed below.
@@ -14,3 +15,4 @@
  *= require_tree .
  *= require_self
  */
+`
