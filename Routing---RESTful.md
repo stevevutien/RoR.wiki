@@ -1,6 +1,7 @@
 ### Resources 
 >     resources :students  
 
+### Normal routing
 
 >     get '/users', to: 'users#index'
 
