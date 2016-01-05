@@ -1,4 +1,6 @@
 ### Resources 
+- Use this one as much as possible
+
 >     resources :students  
 
 ### Normal routing
