@@ -2,11 +2,11 @@
 - Security purposes
 - Select certain key value pairs from params hash
 
-      def user params
+       def user params
 
-      params.require(:user).permit(:name)
+       params.require(:user).permit(:name)
 
-      end
+       end
 
 ### form_for
 - pass a model as an argument
