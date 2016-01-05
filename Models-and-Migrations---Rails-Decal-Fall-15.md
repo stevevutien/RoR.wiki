@@ -10,6 +10,10 @@ PostgreSQL, SQLit, MySQL, MongoDB
 
 ### Migrations
     rake db:migrate  
-
-
 >never change Migrated Migrations
+
+### Types of migrations:
+- Adding column
+- Removing column
+- Renaming column
+
