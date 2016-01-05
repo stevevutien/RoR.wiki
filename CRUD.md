@@ -1,13 +1,11 @@
-
-#### Create  
-Action: new, create
-
 #### Read  
 Action: index, show  
 `def index  
     @subjects = Subject.sorted  
 end`  
 
+#### Create  
+Action: new, create
 
 #### Update  
 Action: edit, update  
