@@ -3,8 +3,10 @@
 
 >     resources :students  
 
+- User member and collection to define more actions
+
 ### Normal routing
 
 >     get '/users', to: 'users#index'
 
-*Users Controller looking for Index method*
+- Users Controller looking for Index method*
