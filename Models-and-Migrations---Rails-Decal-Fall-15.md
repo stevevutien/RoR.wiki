@@ -10,6 +10,7 @@ PostgreSQL, SQLit, MySQL, MongoDB
 
 ### Migrations
 - update your DB  
-    rake db:migrate
+    rake db:migrate  
+
 
 - never change Migrated Migrations
