@@ -1,12 +1,15 @@
 ### Strong Parameters:
 - Security purposes
 - Select certain key value pairs from params hash
+>    curl -d "user[admin]=true"
 
 >      def user params
 
  >       params.require(:user).permit(:name)
 
 >      end
+
+- Params: when call a post action like create
 
 ### form_for
 - pass a model as an argument
