@@ -12,7 +12,7 @@
 - pass a model as an argument
 
 #### validations
-> validates :email, format: { with: EMAIL_PATTERN }, uniqueness: true, presence: true
+>     validates :email, format: { with: EMAIL_PATTERN }, uniqueness: true, presence: true
 
 #### Read  
 Action: index, show  
