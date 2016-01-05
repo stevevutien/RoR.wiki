@@ -1,6 +1,9 @@
 ### Strong Parameters:
 - Security purposes
 - Select certain key value pairs from params hash
+> def user params
+    params.require(:user).permit(:name)
+end
 
 ### form_for
 - pass a model as an argument
@@ -13,7 +16,7 @@ Action: index, show
 Action: new, create
 
 #### Update  
-Action: edit, update  
+Action: edit (find user), update (update_attributes)  
 
 #### Delete  
 Action: delete, destroy  
