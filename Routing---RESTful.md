@@ -1,5 +1,6 @@
 ### Resources 
->    resources :students
+>    resources :students  
+
 
 > get '/users', to: 'users#index'
 
