@@ -1,3 +1,7 @@
+### Strong Parameters:
+- Security purposes
+- Select certain key value pairs from params hash
+
 #### Read  
 Action: index, show  
 
