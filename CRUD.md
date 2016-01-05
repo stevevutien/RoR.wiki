@@ -2,7 +2,7 @@
 - Security purposes
 - Select certain key value pairs from params hash
 
->    EX: curl -d "user[admin]=true"
+>    Eg: curl -d "user[admin]=true"  
 
 >      def user params
 
