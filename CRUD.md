@@ -1,10 +1,12 @@
 ### Strong Parameters:
-- Security purposes
+- Security purposes, only take some selected params
 - Select certain key value pairs from params hash
 
 >     Eg: curl -d "user[admin]=true"  
 
->      def user params
+>      def create @user = User.new user_params end
+
+>      def user_params
 
  >       params.require(:user).permit(:name)
 
