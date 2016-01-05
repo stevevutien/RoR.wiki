@@ -2,6 +2,9 @@
 - Security purposes
 - Select certain key value pairs from params hash
 
+### form_for
+- pass a model as an argument
+
 #### Read  
 Action: index, show  
 
