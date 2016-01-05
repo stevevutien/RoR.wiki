@@ -1,8 +1,6 @@
 #### Read  
 Action: index, show  
->def index  
-    @subjects = Subject.sorted  
-end  
+
 
 #### Create  
 Action: new, create
