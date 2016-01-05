@@ -1,6 +1,7 @@
 ### Strong Parameters:
 - Security purposes
 - Select certain key value pairs from params hash
+
 > def user params
     params.require(:user).permit(:name)
 end
