@@ -1,7 +1,8 @@
 ### Strong Parameters:
 - Security purposes
 - Select certain key value pairs from params hash
->    curl -d "user[admin]=true"
+
+>    EX: curl -d "user[admin]=true"
 
 >      def user params
 
