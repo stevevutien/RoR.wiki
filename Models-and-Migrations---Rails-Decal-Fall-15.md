@@ -12,4 +12,4 @@ PostgreSQL, SQLit, MySQL, MongoDB
     rake db:migrate  
 
 
-** never change Migrated Migrations **
+**never change Migrated Migrations**
