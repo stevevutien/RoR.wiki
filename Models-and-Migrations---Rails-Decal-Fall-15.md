@@ -9,7 +9,7 @@ PostgreSQL, SQLit, MySQL, MongoDB
     rails generate model User name:string age:integer
 
 ### Migrations
-- update your DB  
+#### update your DB  
     rake db:migrate  
 
 
