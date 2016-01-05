@@ -1,7 +1,7 @@
 ### Resources 
->    resources :students  
+>     resources :students  
 
 
-> get '/users', to: 'users#index'
+>      get '/users', to: 'users#index'
 
 *Users Controller looking for Index method*
